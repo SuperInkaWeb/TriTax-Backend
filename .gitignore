@@ -1,0 +1,17 @@
+# Secretos y configuración local
+.env
+# Entorno de Python
+.venv/
+__pycache__/
+*.pyc
+# Archivos del sistema
+.DS_Store
+# Datos que no se suben
+datos/cache_scrapy/
+datos/reportes.jsonl
+datos/documentos/*
+!datos/documentos/.gitkeep
+# Modelos (pesan varios GB)
+modelo/*.gguf
+modelo/dataset_tributario.jsonl
+datos/tributia.db
