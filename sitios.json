@@ -1,0 +1,79 @@
+[
+  {
+    "nombre": "SUNAT",
+    "inicio": [
+      "https://www.sunat.gob.pe/",
+      "https://orientacion.sunat.gob.pe/",
+      "https://emprender.sunat.gob.pe/"
+    ],
+    "dominios": [
+      "sunat.gob.pe"
+    ],
+    "max_paginas": 300,
+    "filtrar_tema": false
+  },
+  {
+    "nombre": "El Peruano",
+    "inicio": [
+      "https://elperuano.pe/",
+      "https://busquedas.elperuano.pe/"
+    ],
+    "dominios": [
+      "elperuano.pe"
+    ],
+    "max_paginas": 150,
+    "filtrar_tema": true
+  },
+  {
+    "nombre": "Congreso de la República",
+    "inicio": [
+      "https://www.congreso.gob.pe/"
+    ],
+    "dominios": [
+      "congreso.gob.pe"
+    ],
+    "max_paginas": 120,
+    "filtrar_tema": true
+  },
+  {
+    "nombre": "Congreso (gob.pe)",
+    "inicio": [
+      "https://www.gob.pe/congreso-de-la-republica"
+    ],
+    "dominios": [
+      "www.gob.pe"
+    ],
+    "rutas_permitidas": [
+      "/congreso-de-la-republica",
+      "/institucion/congreso"
+    ],
+    "max_paginas": 60,
+    "filtrar_tema": true
+  },
+  {
+    "nombre": "Tribunal Fiscal (MEF)",
+    "inicio": [
+      "https://www.mef.gob.pe/es/?option=com_content&view=category&id=665&Itemid=100145&lang=es",
+      "https://www.mef.gob.pe/es/jurisprudencia/acuerdos-de-sala-plena-y-resoluciones-de-observancia-obligatoria",
+      "https://www.mef.gob.pe/es/jurisprudencia/rtf-de-interes-sobre-quejas",
+      "https://www.mef.gob.pe/es/jurisprudencia/busquedas-de-precedentes-jurisprudenciales",
+      "https://www.mef.gob.pe/es/?option=com_content&language=es-ES&Itemid=101032&lang=es-ES&view=article&id=462"
+    ],
+    "dominios": [
+      "mef.gob.pe"
+    ],
+    "max_paginas": 150,
+    "filtrar_tema": true
+  },
+  {
+    "nombre": "SBS",
+    "inicio": [
+      "https://www.sbs.gob.pe/"
+    ],
+    "dominios": [
+      "sbs.gob.pe"
+    ],
+    "max_paginas": 100,
+    "filtrar_tema": false
+  }
+]

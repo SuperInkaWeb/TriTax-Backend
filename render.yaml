@@ -1,0 +1,57 @@
+# TriTax-Backend: API de TributIA Perú en Render (https://render.com), con Claude como cerebro.
+# En Render: New > Blueprint > elige este repositorio. Luego completa las
+# variables marcadas con "sync: false" (claves) en el panel de Render.
+services:
+  - type: web
+    name: tritax-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-web.txt
+    startCommand: python backend/main.py
+    healthCheckPath: /salud
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: HOST
+        value: 0.0.0.0
+      - key: PROVEEDOR
+        value: claude
+      - key: CLAUDE_MODELO
+        value: claude-sonnet-5-5
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: CLAVE_ACCESO          # se pide una sola vez, para crear la cuenta de administrador
+        sync: false
+      # Dirección del frontend (repositorio TriTax-Frontend), por ejemplo
+      # https://tritax-frontend.onrender.com  (varias, separadas por comas)
+      - key: FRONTEND_ORIGINS
+        sync: false
+      # Base de datos PostgreSQL: Neon (Connect, con Connection pooling) o Supabase (Session pooler)
+      - key: DATABASE_URL
+        sync: false
+      # Modelo propio "tributia", para compararlo con Claude. Se completan en el panel
+      # de Render (no aquí), porque cambian: dirección del túnel de tu Mac, versión...
+      #   MODELO_PROPIO_URL     https://<tu-dominio>.ngrok-free.app/v1
+      #   MODELO_PROPIO_NOMBRE  tributia
+      #   MODELO_PROPIO_VERSION tributia-v0  (v1, v2... tras cada reentrenamiento)
+      #   MODELO_PROPIO_API_KEY la CLAVE_PUENTE de tu Mac
+      - key: MODELO_PROPIO_URL
+        sync: false
+      - key: MODELO_PROPIO_NOMBRE
+        sync: false
+      - key: MODELO_PROPIO_VERSION
+        sync: false
+      - key: MODELO_PROPIO_API_KEY
+        sync: false
+      - key: COMPARAR_MODELOS
+        value: si
+      - key: LIMITE_CONSULTAS_HORA
+        value: "30"
+      - key: NOMBRE_PRODUCTO
+        value: TributIA Perú
+      - key: EMPRESA
+        value: "[RAZÓN SOCIAL DE TU EMPRESA]"
+      - key: RUC_EMPRESA
+        value: "[RUC]"
+      - key: CORREO_CONTACTO
+        value: "[correo@tuempresa.pe]"

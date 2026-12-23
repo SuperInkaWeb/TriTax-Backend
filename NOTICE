@@ -1,0 +1,17 @@
+TributIA Perú
+Copyright (c) 2026 [RAZÓN SOCIAL DE TU EMPRESA]. Todos los derechos reservados sobre el software propio.
+
+Este producto utiliza componentes de terceros:
+
+1. Modelo de lenguaje Qwen3
+   Copyright 2024-2026 Alibaba Cloud
+   Licencia Apache 2.0 — http://www.apache.org/licenses/LICENSE-2.0
+   El modelo fue adaptado (instrucciones, parámetros y, en su caso, reentrenamiento
+   LoRA con datos tributarios) por [RAZÓN SOCIAL DE TU EMPRESA].
+
+2. Software de código abierto: Ollama (MIT), Scrapy (BSD-3-Clause), FastAPI (MIT),
+   Uvicorn (BSD-3-Clause), pypdf (BSD-3-Clause), Unsloth (Apache 2.0).
+
+3. Información tributaria: fuentes públicas de la Superintendencia Nacional de
+   Aduanas y de Administración Tributaria (SUNAT) y normas legales oficiales.
+   Este producto no está afiliado a la SUNAT.
